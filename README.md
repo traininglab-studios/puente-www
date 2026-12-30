@@ -1,1 +1,1 @@
-# puente-www
+Redirige traininglabstudios.com vers www.traininglabstudios.com.
